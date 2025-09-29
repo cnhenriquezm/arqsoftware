@@ -4,10 +4,8 @@
  */
 package com.sistemaminitores.persistencia;
 
-import com.sistemaminitores.accesodatos.Bd;
-import com.sistemaminitores.accesodatos.ConfigDB;
 import java.util.List;
-import com.sistemaminitores.persistencia.Monitor;
+import com.sistemaminitores.modelo.Monitor;
 import com.sistemaminitores.servicio.MonitorServicio;
 import java.io.IOException;
 import java.io.PrintWriter;

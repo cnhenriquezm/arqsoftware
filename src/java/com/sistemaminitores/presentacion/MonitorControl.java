@@ -4,7 +4,7 @@
  */
 package com.sistemaminitores.presentacion;
 
-import com.sistemaminitores.persistencia.Monitor;
+import com.sistemaminitores.modelo.Monitor;
 import com.sistemaminitores.servicio.MonitorServicio;
 import java.io.IOException;
 import java.io.PrintWriter;

@@ -4,7 +4,7 @@
  */
 package com.sistemaminitores.servicio;
 
-import com.sistemaminitores.persistencia.Monitor;
+import com.sistemaminitores.modelo.Monitor;
 import com.sistemaminitores.persistencia.MonitorRepositorio;
 import java.util.List;
 
